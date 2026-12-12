@@ -215,7 +215,7 @@
         "sourceUrl": "https://electiondatavault.co.uk/data/",
         "license": "Free commercial reuse",
         "licenseUrl": "https://electiondatavault.co.uk/about/",
-        "generatedAt": "2026-12-11T05:54:02.647Z",
+        "generatedAt": "2026-12-12T01:32:18.515Z",
         "supplementarySource": {
           "name": "Wikipedia contributors",
           "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election",
@@ -234,7 +234,7 @@
         "license": "Open Parliament Licence",
         "licenseUrl": "https://www.parliament.uk/site-information/copyright/open-parliament-licence/",
         "electionDate": "2024-07-04",
-        "generatedAt": "2026-12-11T05:54:02.647Z"
+        "generatedAt": "2026-12-12T01:32:18.515Z"
       }
     },
     {
@@ -475,7 +475,7 @@
       "file": "/data/spain-regions.json",
       "rightsSource": "wikipedia",
       "metadata": {
-        "generatedAt": "2026-12-11T05:55:14.925Z",
+        "generatedAt": "2026-12-12T01:33:28.234Z",
         "methodology": "Headline vote estimates from the cited regional polling tables (raw vote-intention duplicates are excluded); the current snapshot averages each pollster's latest post-election poll within 180 days of the latest poll.",
         "rightsSource": "wikipedia",
         "source": "Wikipedia contributors",
@@ -506,8 +506,8 @@
           "https://en.wikipedia.org/wiki/2027_Melilla_Assembly_election"
         ],
         "failedRegions": [
-          "canarias",
-          "comunitat-valenciana"
+          "illes-balears",
+          "canarias"
         ]
       }
     },
