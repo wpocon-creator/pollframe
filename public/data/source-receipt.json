@@ -215,7 +215,7 @@
         "sourceUrl": "https://electiondatavault.co.uk/data/",
         "license": "Free commercial reuse",
         "licenseUrl": "https://electiondatavault.co.uk/about/",
-        "generatedAt": "2026-12-17T05:55:05.663Z",
+        "generatedAt": "2026-12-17T15:06:31.960Z",
         "supplementarySource": {
           "name": "Wikipedia contributors",
           "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election",
@@ -234,7 +234,7 @@
         "license": "Open Parliament Licence",
         "licenseUrl": "https://www.parliament.uk/site-information/copyright/open-parliament-licence/",
         "electionDate": "2024-07-04",
-        "generatedAt": "2026-12-17T05:55:05.663Z"
+        "generatedAt": "2026-12-17T15:06:31.960Z"
       }
     },
     {
@@ -475,7 +475,7 @@
       "file": "/data/spain-regions.json",
       "rightsSource": "wikipedia",
       "metadata": {
-        "generatedAt": "2026-12-17T05:56:34.202Z",
+        "generatedAt": "2026-12-17T15:07:44.890Z",
         "methodology": "Headline vote estimates from the cited regional polling tables (raw vote-intention duplicates are excluded); the current snapshot averages each pollster's latest post-election poll within 180 days of the latest poll.",
         "rightsSource": "wikipedia",
         "source": "Wikipedia contributors",
@@ -526,12 +526,12 @@
       "rightsSource": "cis",
       "metadata": {
         "source": "Centro de Investigaciones Sociológicas",
-        "study": "3582",
-        "sourceUrl": "https://www.cis.es/es/estudios/barometro-de-octubre-2026",
-        "studyUrl": "https://www.cis.es/documents/20117/14396821/es3582mar.pdf/49717326-7aad-cfc5-9460-e889f1d43193?version=1.0&t=1792653744506",
+        "study": "3587",
+        "sourceUrl": "https://www.cis.es/es/estudios/barometro-de-noviembre-2026",
+        "studyUrl": "https://www.cis.es/documents/20117/14480966/es3587mar.pdf/90792fb9-dfad-8360-dc4c-beb119057376?version=1.0&t=1797496276906",
         "fieldwork": [
-          "2026-10-01",
-          "2026-10-06"
+          "2026-11-10",
+          "2026-11-17"
         ],
         "licenseUrl": "https://www.cis.es/es/condiciones-reutilizaci%C3%B3n-datos-del-cis",
         "changes": "Published aggregate percentages selected, sorted and presented in Pollframe charts."
