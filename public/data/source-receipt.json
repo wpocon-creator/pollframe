@@ -215,7 +215,7 @@
         "sourceUrl": "https://electiondatavault.co.uk/data/",
         "license": "Free commercial reuse",
         "licenseUrl": "https://electiondatavault.co.uk/about/",
-        "generatedAt": "2026-12-22T19:21:32.480Z",
+        "generatedAt": "2026-12-23T00:30:34.994Z",
         "supplementarySource": {
           "name": "Wikipedia contributors",
           "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election",
@@ -234,7 +234,7 @@
         "license": "Open Parliament Licence",
         "licenseUrl": "https://www.parliament.uk/site-information/copyright/open-parliament-licence/",
         "electionDate": "2024-07-04",
-        "generatedAt": "2026-12-22T19:21:32.480Z"
+        "generatedAt": "2026-12-23T00:30:34.994Z"
       }
     },
     {
@@ -475,7 +475,7 @@
       "file": "/data/spain-regions.json",
       "rightsSource": "wikipedia",
       "metadata": {
-        "generatedAt": "2026-12-22T19:22:51.326Z",
+        "generatedAt": "2026-12-23T00:31:38.827Z",
         "methodology": "Headline vote estimates from the cited regional polling tables (raw vote-intention duplicates are excluded); the current snapshot averages each pollster's latest post-election poll within 180 days of the latest poll.",
         "rightsSource": "wikipedia",
         "source": "Wikipedia contributors",
@@ -496,6 +496,7 @@
           "https://en.wikipedia.org/wiki/Next_Catalan_regional_election",
           "https://en.wikipedia.org/wiki/Next_Valencian_regional_election",
           "https://en.wikipedia.org/wiki/2025_Extremaduran_regional_election",
+          "https://en.wikipedia.org/wiki/Next_Extremaduran_regional_election",
           "https://en.wikipedia.org/wiki/Next_Galician_regional_election",
           "https://en.wikipedia.org/wiki/2027_Madrilenian_regional_election",
           "https://en.wikipedia.org/wiki/2027_Murcian_regional_election",
