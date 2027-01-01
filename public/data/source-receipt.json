@@ -475,7 +475,7 @@
       "file": "/data/spain-regions.json",
       "rightsSource": "wikipedia",
       "metadata": {
-        "generatedAt": "2026-12-31T16:27:39.669Z",
+        "generatedAt": "2027-01-01T01:26:56.435Z",
         "methodology": "Headline vote estimates from the cited regional polling tables (raw vote-intention duplicates are excluded); the current snapshot averages each pollster's latest post-election poll within 180 days of the latest poll.",
         "rightsSource": "wikipedia",
         "source": "Wikipedia contributors",
@@ -507,7 +507,10 @@
           "https://en.wikipedia.org/wiki/2027_Ceuta_Assembly_election",
           "https://en.wikipedia.org/wiki/2027_Melilla_Assembly_election"
         ],
-        "failedRegions": []
+        "failedRegions": [
+          "illes-balears",
+          "canarias"
+        ]
       }
     },
     {
