@@ -475,7 +475,7 @@
       "file": "/data/spain-regions.json",
       "rightsSource": "wikipedia",
       "metadata": {
-        "generatedAt": "2027-01-01T22:18:03.129Z",
+        "generatedAt": "2027-01-02T06:23:27.673Z",
         "methodology": "Headline vote estimates from the cited regional polling tables (raw vote-intention duplicates are excluded); the current snapshot averages each pollster's latest post-election poll within 180 days of the latest poll.",
         "rightsSource": "wikipedia",
         "source": "Wikipedia contributors",
@@ -508,7 +508,9 @@
           "https://en.wikipedia.org/wiki/2027_Melilla_Assembly_election"
         ],
         "failedRegions": [
-          "illes-balears"
+          "illes-balears",
+          "canarias",
+          "comunitat-valenciana"
         ]
       }
     },
